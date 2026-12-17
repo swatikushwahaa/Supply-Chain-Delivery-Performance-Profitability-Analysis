@@ -130,7 +130,7 @@ Prioritize monitoring and resolution of critical Consumer orders. Focus on reduc
 #### Inisght 1 : Delivery failure is a shipping mode problem
 - ~55% of all orders carry late delivery risk
 - First Class and Second Class both exceed 50% late rate
-- Standard Class handles 60% of all orders at near-zero delay
+- Standard Class handles 60% of all orders with relatively lower late delivery rate.
 - All 5 markets show identical ~10-11% critical order rate —
   confirming this is NOT a regional problem
 
@@ -159,20 +159,20 @@ Prioritize monitoring and resolution of critical Consumer orders. Focus on reduc
 ### Recommendations
 
 1. **Route high-value orders to Standard Class**
-   First and Second Class exceed 50% late rate. Standard Class operates at near-zero delay with 60% of volume. Switch orders with profit above $50 to Standard Class automatically.
-
-2. **Set minimum margin floor for Sports categories**
+   Standard Class demonstrates a relatively lower late-delivery rate compared with First and Second Class. Prioritise high-value orders for delivery monitoring and investigate the operational factors contributing to delays across shipping modes before changing shipping allocations.
+   
+3. **Set minimum margin floor for Sports categories**
    Increase price floor by 15-20% or cap discounts at 10% for Tennis, Golf, and As Seen on TV categories.
 
-3. **Weekly critical order review - Europe and LATAM**
+4. **Weekly critical order review - Europe and LATAM**
    Use Page 2 dashboard filtered to these markets weekly and Escalate top 50 risk-score orders to carrier for priority handling. Focus on First Class orders
    these markets first.
 
-4. **Evaluated profitability across all product categories**
+5. **Evaluated profitability across all product categories**
    Introduce category-level margin controls, reduce aggressive discounting, and establish minimum profitability thresholds. Estimated recovery opportunity: $400K
    -$600K annually.
    
-5. **High Critical orders by Segment requiring immediate intervention**
+6. **High Critical orders by Segment requiring immediate intervention**
    Prioritize monitoring and resolution of critical Consumer orders.
    
 ---
